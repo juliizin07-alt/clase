@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV Profesional - Laila Julieta Niz</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary: #1e293b;
+            --accent: #3b82f6;
+            --text-main: #334155;
+            --text-light: #64748b;
+            --bg: #f1f5f9;
+            --white: #ffffff;
+        }
+
+        body { 
+            font-family: 'Inter', sans-serif; 
+            background-color: var(--bg); 
+            color: var(--text-main); 
+            margin: 0; 
+            padding: 40px 20px;
+            line-height: 1.6;
+        }
+
+        .cv-wrapper {
+            max-width: 1000px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 300px 1fr;
+            gap: 25px;
+        }
+
+        /* Columna Izquierda (Sidebar) */
+        .sidebar {
+            background: var(--primary);
+            color: var(--white);
+            padding: 40px 30px;
+            border-radius: 20px;
+            height: fit-content;
+        }
+
+        .profile-img {
+            width: 120px;
+            height: 120px;
+            background: var(--accent);
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3em;
+        }
+
+        .sidebar h2 { font-size: 1.2em; border-bottom: 1px solid #334155; padding-bottom: 10px; margin-top: 30px; }
+        .sidebar p { font-size: 0.9em; color: #cbd5e1; }
+        .contact-link { color: var(--accent); text-decoration: none; display: block; margin: 10px 0; font-size: 0.85em; }
+
+        /* Columna Derecha (Contenido) */
+        .main-content { display: grid; gap: 25px; }
+        
+        .card {
+            background: var(--white);
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
+        }
+
+        .header-card {
+            background: linear-gradient(135deg, var(--accent), #2563eb);
+            color: white;
+        }
+
+        h1 { margin: 0; font-size: 2.2em; font-weight: 700; }
+        .tagline { opacity: 0.9; font-size: 1.1em; }
+
+        h3 { color: var(--primary); border-left: 4px solid var(--accent); padding-left: 15px; margin-bottom: 20px; }
+        
+        .timeline-item { margin-bottom: 20px; padding-bottom: 15px; border-bottom: 1px solid #f1f5f9; }
+        .timeline-item:last-child { border: none; }
+        .date { font-size: 0.85em; color: var(--accent); font-weight: 600; }
+        .job-title { font-weight: 600; display: block; }
+
+        .skills-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+        .skill-tag { background: #eff6ff; color: var(--accent); padding: 5px 12px; border-radius: 8px; font-size: 0.85em; font-weight: 600; text-align: center; }
+
+        @media (max-width: 768px) {
+            .cv-wrapper { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="cv-wrapper">
+        <aside class="sidebar">
+            <div class="profile-img">
+                <i class="fas fa-user-nurse"></i>
+            </div>
+            <center><h2>CONTACTO</h2></center>
+            <p><i class="fas fa-envelope"></i> juli@ejemplo.com</p>
+            <p><i class="fas fa-location-dot"></i> Ayacucho, Buenos Aires</p>
+            <a href="#" class="contact-link"><i class="fab fa-github"></i> github.com/juli</a>
+            <a href="#" class="contact-link"><i class="fab fa-linkedin"></i> linkedin.com/in/juli</a>
+
+            <h2>IDIOMAS</h2>
+            <p>Español (Nativo)<br>Inglés (Técnico)</p>
+
+            <h2>LOGROS</h2>
+            <p>• Diplomatura en curso<br>• Proyecto "Enfermería en Ruta" activo</p>
+        </aside>
+
+        <main class="main-content">
+            <section class="card header-card">
+                <h1>LAILA JULIETA NIZ</h1>
+                <p class="tagline">Enfermería Profesional & Desarrolladora Python Junior</p>
+            </section>
+
+            <section class="card">
+                <h3><i class="fas fa-briefcase"></i> PERFIL PROFESIONAL</h3>
+                <p>Estudiante avanzada de enfermería con una sólida base técnica en desarrollo de software. Especializada en la creación de herramientas digitales para optimizar procesos de salud, utilizando Python y Django para el backend.</p>
+            </section>
+
+            <section class="card">
+                <h3><i class="fas fa-graduation-cap"></i> FORMACIÓN ACADÉMICA</h3>
+                <div class="timeline-item">
+                    <span class="date">2025 - Actualidad</span>
+                    <span class="job-title">Diplomatura en Programación</span>
+                    <p>Enfoque en arquitectura web, lógica de programación y Django Framework.</p>
+                </div>
+                <div class="timeline-item">
+                    <span class="date">Finalizado Oct 2025</span>
+                    <span class="job-title">Investigación: Evolución de Sistemas Operativos</span>
+                    <p>Análisis técnico sobre la arquitectura de Windows y sistemas de archivos.</p>
+                </div>
+            </section>
+
+            <section class="card">
+                <h3><i class="fas fa-code"></i> HABILIDADES TÉCNICAS</h3>
+                <div class="skills-grid">
+                    <div class="skill-tag">Python & Django</div>
+                    <div class="skill-tag">Git / GitHub</div>
+                    <div class="skill-tag">Bases de Datos SQL</div>
+                    <div class="skill-tag">Sistemas Operativos</div>
+                    <div class="skill-tag">Protocolos TCP/IP</div>
+                    <div class="skill-tag">Software Médico</div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+</body>
+</html>

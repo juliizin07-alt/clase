@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Laila Julieta Niz</title>
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --accent: #3498db;
+            --bg: #f8f9fa;
+        }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: var(--bg); color: var(--primary); margin: 0; padding: 40px; }
+        .cv-container { max-width: 900px; margin: auto; background: white; padding: 40px; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+        header { border-bottom: 3px solid var(--accent); padding-bottom: 20px; margin-bottom: 30px; }
+        h1 { margin: 0; font-size: 2.5em; text-transform: uppercase; letter-spacing: 2px; }
+        .subtitle { color: var(--accent); font-size: 1.2em; font-weight: bold; }
+        .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
+        h2 { border-left: 5px solid var(--accent); padding-left: 15px; font-size: 1.5em; margin-top: 30px; }
+        ul { padding-left: 20px; }
+        li { margin-bottom: 10px; }
+        .contact-info { margin-top: 10px; font-style: italic; }
+    </style>
+</head>
+<body>
+    <div class="cv-container">
+        <header>
+            <h1>Laila Julieta Niz</h1>
+            <div class="subtitle">Enfermería & Desarrollo de Software</div>
+            <div class="contact-info">Ayacucho, Buenos Aires | Estudiante de Diplomatura</div>
+        </header>
+
+        <div class="grid">
+            <div class="col-left">
+                <h2>Experiencia y Proyectos</h2>
+                <p><strong>Enfermería en Ruta</strong><br>Desarrollo de plataforma para gestión de salud en tránsito.</p>
+                
+                <h2>Educación</h2>
+                <p><strong>Diplomatura en Programación</strong><br>Enfoque en Python, Django y Git.</p>
+            </div>
+
+            <div class="col-right">
+                <h2>Habilidades</h2>
+                <ul>
+                    <li>Python / Django Framework</li>
+                    <li>Administración de Sistemas (Windows/Linux)</li>
+                    <li>Bases de Datos (SQLite/SQL)</li>
+                    <li>Protocolos de Red (TCP/IP)</li>
+                </ul>
+
+                <h2>Herramientas</h2>
+                <p>VS Code, Git, GitHub, VirtualBox, Docker.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
